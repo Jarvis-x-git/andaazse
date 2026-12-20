@@ -4,7 +4,7 @@ uvicorn==0.52.1
 pydantic==2.13.4
 python-multipart==0.0.32
 python-dotenv==1.2.2
-av==16.1.0
+av==19.1.0
 numpy==2.3.5
 imageio-ffmpeg==0.8.2
 faster-whisper==1.2.1
