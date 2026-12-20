@@ -2,7 +2,7 @@
 fastapi==0.141.1
 uvicorn==0.52.1
 pydantic==2.13.4
-python-multipart==0.0.32
+python-multipart==0.0.34
 python-dotenv==1.2.2
 av==16.1.0
 numpy==2.3.5
