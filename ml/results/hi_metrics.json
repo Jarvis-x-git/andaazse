@@ -1,0 +1,13 @@
+{
+  "videos": 5,
+  "pairs": 110,
+  "positives": 27,
+  "queries": 27,
+  "ranked_queries": 27,
+  "top1": 0.18518518518518517,
+  "random_top1": 0.2561728395061728,
+  "precision": 0.0,
+  "recall": 0.0,
+  "f1": 0.0,
+  "average_precision": 0.34479426243340666
+}

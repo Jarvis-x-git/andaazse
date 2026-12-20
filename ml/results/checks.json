@@ -1,0 +1,57 @@
+{
+  "clip_id": "a05ae181bd423e51",
+  "labels": [
+    {
+      "frame": "frame_006.jpg",
+      "seconds": 6,
+      "candidates": [],
+      "unreadable_regions": 1
+    },
+    {
+      "frame": "frame_009.jpg",
+      "seconds": 9,
+      "candidates": [],
+      "unreadable_regions": 1
+    },
+    {
+      "frame": "frame_015.jpg",
+      "seconds": 15,
+      "candidates": [
+        "3/4 cup suji, 2 tbsp flour"
+      ],
+      "unreadable_regions": 0
+    },
+    {
+      "frame": "frame_027.jpg",
+      "seconds": 27,
+      "candidates": [
+        "3/4 cup sugar"
+      ],
+      "unreadable_regions": 0
+    }
+  ],
+  "checks": [
+    {
+      "seconds": 15,
+      "ingredient": "suji",
+      "screen": "3/4 cup",
+      "generated": null,
+      "status": "missing ingredient"
+    },
+    {
+      "seconds": 15,
+      "ingredient": "flour",
+      "screen": "2 tbsp",
+      "generated": "2 tsp",
+      "status": "possible conflict"
+    },
+    {
+      "seconds": 27,
+      "ingredient": "sugar",
+      "screen": "3/4 cup",
+      "generated": null,
+      "status": "missing ingredient"
+    }
+  ],
+  "notes": "Unverified OCR. Yellow labels only. Amounts are compared as text. Review uncertain regions and any unit differences."
+}

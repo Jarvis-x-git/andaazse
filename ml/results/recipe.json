@@ -1,0 +1,220 @@
+{
+  "clip_id": "a05ae181bd423e51",
+  "title": "Suji Halwa",
+  "ingredients": [
+    {
+      "name": "unmel ghee",
+      "quantity": null,
+      "mentions": [],
+      "speech_ids": [
+        2
+      ]
+    },
+    {
+      "name": "wheat flour",
+      "quantity": "2 tsp",
+      "mentions": [
+        {
+          "value": "2 tsp",
+          "speech_id": 3,
+          "kind": "amount",
+          "ingredient": "wheat flour",
+          "quote": "Add 2 tsp wheat flour, i.e. 1 cup"
+        }
+      ],
+      "speech_ids": [
+        3
+      ]
+    },
+    {
+      "name": "saffron water",
+      "quantity": null,
+      "mentions": [],
+      "speech_ids": [
+        5
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "row": 1,
+      "instruction": "Take any measurement equivalent to 1 bowl for the recipe.",
+      "original_speech_ids": [
+        1
+      ],
+      "speech_ids": [
+        1
+      ],
+      "start_s": 5.42,
+      "end_s": 9.32,
+      "quote": "For that, you can use any measurement of 1 bowl",
+      "measurements": [],
+      "candidate_frames": [
+        {
+          "timestamp_s": 6,
+          "frame_key": "frame_006.jpg",
+          "description": "Pouring water into a pot.",
+          "available": true,
+          "score": 0.061,
+          "rank": 0.2956
+        },
+        {
+          "timestamp_s": 9,
+          "frame_key": "frame_009.jpg",
+          "description": "Pouring yellow food coloring into a pot.",
+          "available": true,
+          "score": 0.0497,
+          "rank": 0.2645
+        }
+      ],
+      "flags": [
+        "Check unparsed number",
+        "Weak caption match"
+      ],
+      "needs_review": true
+    },
+    {
+      "row": 2,
+      "instruction": "Roast 2 teaspoons of wheat flour well.",
+      "original_speech_ids": [
+        4
+      ],
+      "speech_ids": [
+        3,
+        4
+      ],
+      "start_s": 13.84,
+      "end_s": 20.92,
+      "quote": "Add 2 tsp wheat flour, i.e. 1 cup You have to roast it well",
+      "measurements": [
+        "2 tsp",
+        "1 cup"
+      ],
+      "candidate_frames": [
+        {
+          "timestamp_s": 18,
+          "frame_key": "frame_018.jpg",
+          "description": "Frying eggs with a black pepper pattern.",
+          "available": true,
+          "score": 0.0509,
+          "rank": 0.419
+        },
+        {
+          "timestamp_s": 15,
+          "frame_key": "frame_015.jpg",
+          "description": "Clear liquid in a pan.",
+          "available": true,
+          "score": 0.0624,
+          "rank": 0.2141
+        }
+      ],
+      "flags": [
+        "Weak caption match"
+      ],
+      "needs_review": true
+    },
+    {
+      "row": 3,
+      "instruction": "Add saffron water to the roasted wheat flour.",
+      "original_speech_ids": [
+        5
+      ],
+      "speech_ids": [
+        3,
+        4,
+        5
+      ],
+      "start_s": 13.84,
+      "end_s": 25.78,
+      "quote": "Add 2 tsp wheat flour, i.e. 1 cup You have to roast it well And add the saffron water that I had made in the starter",
+      "measurements": [
+        "2 tsp",
+        "1 cup"
+      ],
+      "candidate_frames": [
+        {
+          "timestamp_s": 21,
+          "frame_key": "frame_021.jpg",
+          "description": "Clear liquid with bubbles on top.",
+          "available": true,
+          "score": 0.0545,
+          "rank": 0.3159
+        },
+        {
+          "timestamp_s": 18,
+          "frame_key": "frame_018.jpg",
+          "description": "Frying eggs with a black pepper pattern.",
+          "available": true,
+          "score": 0.0591,
+          "rank": 0.252
+        }
+      ],
+      "flags": [
+        "Weak caption match"
+      ],
+      "needs_review": true
+    },
+    {
+      "row": 4,
+      "instruction": "Cook suji properly after adding the saffron water.",
+      "original_speech_ids": [
+        6
+      ],
+      "speech_ids": [
+        5,
+        6
+      ],
+      "start_s": 20.92,
+      "end_s": 30.060000000000002,
+      "quote": "And add the saffron water that I had made in the starter And after cooking suji properly, check out the sugar and dry fruit diet.",
+      "measurements": [],
+      "candidate_frames": [
+        {
+          "timestamp_s": 27,
+          "frame_key": "frame_027.jpg",
+          "description": "Sugar is being poured into a bubbling mixture in a pan.",
+          "available": true,
+          "score": 0.0609,
+          "rank": 0.2803
+        },
+        {
+          "timestamp_s": 24,
+          "frame_key": "frame_024.jpg",
+          "description": "Egg is poured into a hot pan with a foamy texture.",
+          "available": true,
+          "score": 0.0536,
+          "rank": 0.2798
+        }
+      ],
+      "flags": [
+        "Weak caption match"
+      ],
+      "needs_review": true
+    }
+  ],
+  "measurements": [
+    {
+      "value": "1 cup",
+      "speech_id": 2,
+      "kind": "amount",
+      "ingredient": null,
+      "quote": "I have used unmel ghee, so I have taken less than 1 cup"
+    },
+    {
+      "value": "2 tsp",
+      "speech_id": 3,
+      "kind": "amount",
+      "ingredient": "wheat flour",
+      "quote": "Add 2 tsp wheat flour, i.e. 1 cup"
+    },
+    {
+      "value": "1 cup",
+      "speech_id": 3,
+      "kind": "amount",
+      "ingredient": null,
+      "quote": "Add 2 tsp wheat flour, i.e. 1 cup"
+    }
+  ],
+  "warnings": [],
+  "unavailable_frame_times": []
+}

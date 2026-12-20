@@ -1,0 +1,42 @@
+{
+  "train": {
+    "videos": 148,
+    "pairs": 4300,
+    "positives": 1023,
+    "queries": 1023,
+    "ranked_queries": 1023,
+    "top1": 0.8216845878136201,
+    "random_top1": 0.24902248289345064,
+    "precision": 0.728042328042328,
+    "recall": 0.6725317693059628,
+    "f1": 0.6991869918699187,
+    "average_precision": 0.779830945149167
+  },
+  "dev": {
+    "videos": 29,
+    "pairs": 867,
+    "positives": 206,
+    "queries": 206,
+    "ranked_queries": 206,
+    "top1": 0.7758899676375405,
+    "random_top1": 0.24894822006472492,
+    "precision": 0.7037037037037037,
+    "recall": 0.6456310679611651,
+    "f1": 0.6734177215189874,
+    "average_precision": 0.7353322323689223
+  },
+  "test": {
+    "videos": 60,
+    "pairs": 1725,
+    "positives": 414,
+    "queries": 414,
+    "ranked_queries": 414,
+    "top1": 0.8297101449275363,
+    "random_top1": 0.2508454106280193,
+    "precision": 0.7301587301587301,
+    "recall": 0.6666666666666666,
+    "f1": 0.696969696969697,
+    "average_precision": 0.7746271646436973
+  },
+  "word_cosine_baseline_top1": 0.8128824476650562
+}

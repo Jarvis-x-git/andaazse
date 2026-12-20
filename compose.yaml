@@ -1,0 +1,24 @@
+services:
+  kitchen:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    volumes:
+      - recipes:/data
+      - speech:/models
+    environment:
+      ENGINE: cpu
+      WHISPER_MODEL: ${WHISPER_MODEL:-base}
+      RETENTION_DAYS: ${RETENTION_DAYS:-30}
+    restart: unless-stopped
+    init: true
+    read_only: true
+    tmpfs:
+      - /tmp:size=512m
+    security_opt:
+      - no-new-privileges:true
+    cap_drop:
+      - ALL
+volumes:
+  recipes:
+  speech:

@@ -1,0 +1,28 @@
+[
+  {
+    "start_s": 2,
+    "end_s": 5,
+    "text": "thoda ghee daalo",
+    "segment_id": 0,
+    "frame": {
+      "timestamp_s": 6,
+      "frame_key": "b.jpg",
+      "description": "pour ghee into pan"
+    },
+    "score": 0.9282743450697624,
+    "quantity": null,
+    "needs_review": true,
+    "status": "candidate"
+  },
+  {
+    "start_s": 31,
+    "end_s": 34,
+    "text": "add cardamom",
+    "segment_id": 1,
+    "frame": null,
+    "score": 0.06903316901584705,
+    "quantity": null,
+    "needs_review": true,
+    "status": "unmatched"
+  }
+]

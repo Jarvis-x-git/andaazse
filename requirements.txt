@@ -1,0 +1,11 @@
+# Single-process web app and local CPU engine (Python 3.11–3.13)
+fastapi==0.141.1
+uvicorn==0.52.1
+pydantic==2.13.4
+python-multipart==0.0.32
+python-dotenv==1.2.2
+av==16.1.0
+numpy==2.3.5
+imageio-ffmpeg==0.8.2
+faster-whisper==1.2.1
+socksio==1.0.0
